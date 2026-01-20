@@ -7,6 +7,7 @@ def zander():
     else:
         print(f'too small your zander need more {size_limit-length}cm to go')
 zander()
+#task2
 def a_room():
     room = input('enter the cabin class:')
     if room == 'A'or room == 'a':
